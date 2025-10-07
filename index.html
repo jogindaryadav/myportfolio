@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+    </style>
+</head>
+<body class="bg-white text-gray-900 dark:bg-gray-900 dark:text-gray-100">
+
+    <!-- Header -->
+    <header class="bg-white fixed top-0 left-0 w-full z-50 shadow-md dark:bg-gray-800">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-gray-800 dark:text-white">Jogindar Yadav</a>
+            <div class="hidden md:flex items-center space-x-6 text-gray-800 dark:text-white">
+                <a href="#home" class="hover:text-cyan-600 dark:hover:text-cyan-400">Home</a>
+                <a href="#about" class="hover:text-cyan-600 dark:hover:text-cyan-400">About</a>
+                <a href="#skills" class="hover:text-cyan-600 dark:hover:text-cyan-400">Skills</a>
+                <a href="#projects" class="hover:text-cyan-600 dark:hover:text-cyan-400">Projects</a>
+                <a href="#contact" class="hover:text-cyan-600 dark:hover:text-cyan-400">Contact</a>
+                <button id="theme-toggle" class="text-xl focus:outline-none ml-4">
+                    <i id="theme-toggle-icon" class="fas fa-circle-half-stroke text-gray-800 dark:text-white"></i>
+                </button>
+            </div>
+            <button id="mobile-menu-button" class="md:hidden text-2xl text-gray-800 dark:text-white">
+                <i class="fas fa-bars"></i>
+            </button>
+        </nav>
+        <div id="mobile-menu" class="hidden md:hidden bg-white dark:bg-gray-800">
+            <a href="#home" class="block py-2 px-4 text-sm hover:bg-gray-200 dark:hover:bg-gray-700 text-gray-800 dark:text-white">Home</a>
+            <a href="#about" class="block py-2 px-4 text-sm hover:bg-gray-200 dark:hover:bg-gray-700 text-gray-800 dark:text-white">About</a>
+            <a href="#skills" class="block py-2 px-4 text-sm hover:bg-gray-200 dark:hover:bg-gray-700 text-gray-800 dark:text-white">Skills</a>
+            <a href="#projects" class="block py-2 px-4 text-sm hover:bg-gray-200 dark:hover:bg-gray-700 text-gray-800 dark:text-white">Projects</a>
+            <a href="#contact" class="block py-2 px-4 text-sm hover:bg-gray-200 dark:hover:bg-gray-700 text-gray-800 dark:text-white">Contact</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Home Section -->
+        <section id="home" class="h-screen flex items-center justify-center text-center bg-cover bg-center bg-[url('public/image/herobg1.jpg')]">
+            <div class="bg-black bg-opacity-60 p-10 rounded-lg">
+                <h1 class="text-5xl font-bold mb-4 text-white">Welcome to My Portfolio</h1>
+                <p class="text-xl mb-8 text-white">I build modern and responsive web applications.</p>
+                <a href="#projects" class="bg-cyan-500 text-white font-bold py-2 px-4 rounded-full hover:bg-cyan-600 transition duration-300">View My Work</a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-20 bg-gray-100 dark:bg-gray-900">
+            <div class="container mx-auto px-6">
+                <h2 class="text-4xl font-bold text-center mb-12 text-gray-800 dark:text-white">About Me</h2>
+                <div class="flex flex-col md:flex-row items-center">
+                    <div class="md:w-1/4 mb-10 md:mb-4 ring-offset-1 ring-offset-red-500">
+                        <img src="./public/image/photo.jpg" alt="My Picture" class=" rounded-full mx-auto shadow-md">
+                    </div>
+                    <div class="md:w-2/3 md:pl-12">
+                        <h3 class="text-3xl font-bold mb-4 text-gray-800 dark:text-white">Who I Am</h3>
+                        <p class="text-lg leading-relaxed text-gray-700 dark:text-gray-300">
+                            I’m Jogindar Yadav, completing diploma in computer engineering from <abbr title="Rupandehi lilaram neupane secondary school siddharthanagar -8 Bhairahawa">RLNSS</abbr> and i am an aspiring Web Developer with skills in HTML, CSS, JavaScript, GSAP, C, Java, and MySQL. I enjoy building functional and user-friendly digital solutions. My goal is to grow into a highly skilled developer who creates impactful and innovative solutions in the modern tech industry. I always trying to learn a new technologies and improve my skills.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="py-20 bg-gray-200 dark:bg-gray-800">
+            <div class="container mx-auto px-6">
+                <h2 class="text-4xl font-bold text-center mb-12 text-gray-800 dark:text-white">My Skills</h2>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                    <div class="p-6 bg-gray-100 rounded-lg shadow-lg hover:shadow-cyan-600/50 transition duration-300 dark:bg-gray-900 dark:hover:shadow-cyan-400/50">
+                        <i class="fab fa-html5 text-5xl text-orange-500 mb-4"></i>
+                        <h3 class="text-xl font-bold text-gray-800 dark:text-white">HTML</h3>
+                    </div>
+                    <div class="p-6 bg-gray-100 rounded-lg shadow-lg hover:shadow-cyan-600/50 transition duration-300 dark:bg-gray-900 dark:hover:shadow-cyan-400/50">
+                        <i class="fab fa-css3-alt text-5xl text-blue-500 mb-4"></i>
+                        <h3 class="text-xl font-bold text-gray-800 dark:text-white">CSS</h3>
+                    </div>
+                    <div class="p-6 bg-gray-100 rounded-lg shadow-lg hover:shadow-cyan-600/50 transition duration-300 dark:bg-gray-900 dark:hover:shadow-cyan-400/50">
+                        <i class="fab fa-js-square text-5xl text-yellow-400 mb-4"></i>
+                        <h3 class="text-xl font-bold text-gray-800 dark:text-white">JavaScript</h3>
+                    </div>
+                    <div class="p-6 bg-gray-100 rounded-lg shadow-lg hover:shadow-cyan-600/50 transition duration-300 dark:bg-gray-900 dark:hover:shadow-cyan-400/50">
+                        <i class="fab fa-github text-5xl mb-4 text-gray-800 dark:text-white"></i>
+                        <h3 class="text-xl font-bold text-gray-800 dark:text-white">GitHub</h3>
+                    </div>
+                    <div class="p-6 bg-gray-100 rounded-lg shadow-lg hover:shadow-cyan-600/50 transition duration-300 dark:bg-gray-900 dark:hover:shadow-cyan-400/50">
+                        <i class="fas fa-calculator text-5xl text-green-500 mb-4"></i>
+                        <h3 class="text-xl font-bold text-gray-800 dark:text-white">Accounting Packages</h3>
+                    </div>
+                    <div class="p-6 bg-gray-100 rounded-lg shadow-lg hover:shadow-cyan-600/50 transition duration-300 dark:bg-gray-900 dark:hover:shadow-cyan-400/50">
+                        <i class="fas fa-laptop-code text-5xl text-red-500 mb-4"></i>
+                        <h3 class="text-xl font-bold text-gray-800 dark:text-white">C Programming</h3>
+                    </div>
+                    <div class="p-6 bg-gray-100 rounded-lg shadow-lg hover:shadow-cyan-600/50 transition duration-300 dark:bg-gray-900 dark:hover:shadow-cyan-400/50">
+                        <i class="fab fa-java text-5xl text-red-400 mb-4"></i>
+                        <h3 class="text-xl font-bold text-gray-800 dark:text-white">Java</h3>
+                    </div>
+                    <div class="p-6 bg-gray-100 rounded-lg shadow-lg hover:shadow-cyan-600/50 transition duration-300 dark:bg-gray-900 dark:hover:shadow-cyan-400/50">
+                        <i class="fas fa-desktop text-5xl text-gray-400 mb-4"></i>
+                        <h3 class="text-xl font-bold text-gray-800 dark:text-white">Computer Basics</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="py-20 bg-gray-100 dark:bg-gray-900">
+            <div class="container mx-auto px-6">
+                <h2 class="text-4xl font-bold text-center mb-12 text-gray-800 dark:text-white">My Projects</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Project 1 -->
+                    <div class="bg-gray-200 rounded-lg overflow-hidden shadow-lg hover:shadow-cyan-600/50 transition duration-300 dark:bg-gray-800 dark:hover:shadow-cyan-400/50">
+                        <img src="./public/image/travel-agencyweb.png" alt="Project 1" class="w-full h-60 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-bold mb-2 text-gray-800 dark:text-white">Project One</h3>
+                            <p class="text-gray-700 mb-4 dark:text-gray-400">A brief description of the project goes here. Explain the technology used and the purpose of the project.</p>
+                            <a href="" class="text-cyan-600 hover:underline dark:text-cyan-400">View Project</a>
+                        </div>
+                    </div>
+                    <!-- Project 2 -->
+                    <div class="bg-gray-200 rounded-lg overflow-hidden shadow-lg hover:shadow-cyan-600/50 transition duration-300 dark:bg-gray-800 dark:hover:shadow-cyan-400/50">
+                        <img src="./public/image/restaurant.png" alt="Project 2" class="w-full h-60 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-bold mb-2 text-gray-800 dark:text-white">Project Two</h3>
+                            <p class="text-gray-700 mb-4 dark:text-gray-400">A brief description of the project goes here. Explain the technology used and the purpose of the project.</p>
+                            <a href="#" class="text-cyan-600 hover:underline dark:text-cyan-400">View Project</a>
+                        </div>
+                    </div>
+                    <!-- Project 3 -->
+                    <div class="bg-gray-200 rounded-lg overflow-hidden shadow-lg hover:shadow-cyan-600/50 transition duration-300 dark:bg-gray-800 dark:hover:shadow-cyan-400/50">
+                        <img src="./public/image/portfolio1.png" alt="Project 3" class="w-full h-60 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-bold mb-2 text-gray-800 dark:text-white">Project Three</h3>
+                            <p class="text-gray-700 mb-4 dark:text-gray-400">A brief description of the project goes here. Explain the technology used and the purpose of the project.</p>
+                            <a href="#" class="text-cyan-600 hover:underline dark:text-cyan-400">View Project</a>
+                        </div>
+                    </div>
+                    <!-- Project 4 -->
+                     
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-20 bg-gray-200 dark:bg-gray-800">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-4xl font-bold mb-8 text-gray-800 dark:text-white">Get In Touch</h2>
+                <p class="text-lg mb-8 text-gray-700 dark:text-gray-300">I'm currently looking for new opportunities. Feel free to reach out!</p>
+                <a href="mailto:your-email@example.com" class="bg-cyan-500 text-white font-bold py-3 px-6 rounded-full hover:bg-cyan-600 transition duration-300">Email Me</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-100 py-6 dark:bg-gray-900">
+        <div class="container mx-auto px-6 text-center text-gray-600 dark:text-gray-500">
+            <p>&copy; 2025 Your Name. All Rights Reserved.</p>
+            <div class="flex justify-center space-x-4 mt-4">
+                <a href="https://github.com/jogindaryadav" class="hover:text-cyan-600 dark:hover:text-cyan-400"><i class="fab fa-github"></i></a>
+                <a href="https://www.facebook.com/jogindar.yadav.202716/" class="hover:text-cyan-600 dark:hover:text-cyan-400"><i class="fab fa-facebook"></i></a>
+                <a href="https://x.com/Er_jogindar" class="hover:text-cyan-600 dark:hover:text-cyan-400"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
